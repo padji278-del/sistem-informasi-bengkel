@@ -113,3 +113,29 @@ Screenshot Project/
 ## 📄 Lisensi
 
 Project ini dibuat untuk keperluan pembelajaran dan pengembangan Sistem Informasi Bengkel Kendaraan.
+## 🔑 Akun Demo
+
+Gunakan akun berikut untuk mencoba fitur aplikasi:
+
+| Keterangan | Informasi |
+|---|---|
+| Nama | Admin Bengkel |
+| Email | admin@localhost.com |
+| Password | @dmin#123 |
+
+## ▶️ Menjalankan Aplikasi
+
+Setelah instalasi dependency dan konfigurasi database SQLite selesai, jalankan:
+
+```bash
+php artisan migrate --seed
+php artisan serve
+```
+
+Buka aplikasi melalui:
+
+```text
+http://127.0.0.1:8000
+```
+
+Login menggunakan akun demo di atas.
